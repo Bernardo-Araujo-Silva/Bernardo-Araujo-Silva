@@ -24,7 +24,7 @@ const bernardo = {
   nome:       "Bernardo Araújo Silva",
   localidade: "Belo Horizonte, MG 🇧🇷",
   cargo:      "Desenvolvedor Full Stack (Estágio) — Governo de Minas Gerais",
-  formação:   "Sistemas de Informação · UNA (6º semestre)",
+  formação:   "Sistemas de Informação · UNA (7º semestre)",
   foco:       ["React", "Vue", "TypeScript", "Laravel", "PHP", "MySQL"]
 };
 ```
